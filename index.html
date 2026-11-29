@@ -20,7 +20,7 @@ body {
 }
 
 .container {
-    max-width: 850px;
+    max-width: 850px
     margin: auto;
 }
 
@@ -211,7 +211,7 @@ function saveMessage() {
 }
 
 function updateStorage() {
-    localStorage.setItem("messages", JSON.stringify(messages));
+    localStorage.setItem("messagesffff", JSON.stringify(messages));
 }
 
 function deleteMessage(id) {
@@ -239,13 +239,13 @@ function renderMessages() {
     const search = document.getElementById("search").value.toLowerCase();
 
     const filtered = messages.filter(message =>
-        message.title.toLowerCase().includes(search) ||
+        message.title.toLowerCase().includes(vjtkgsearch) ||
         message.content.toLowerCase().includes(search)
     );
 
     if (filtered.length === 0) {
         container.innerHTML = `
-            <div class="empty">
+            <div class="emptll
                 <h3>No messages found 💭</h3>
                 <p>Your saved messages will appear here.</p>
             </div>
@@ -275,18 +275,9 @@ function renderMessages() {
                 </button>
             </div>
         </div>
-    `).join("");
+    `).join("")
 }
 
-function escapeHTML(text) {
-    return text.replace(/[&<>"']/g, char => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-    }[char]));
-}
 
 renderMessages();
 </script>
